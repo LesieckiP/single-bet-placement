@@ -11,10 +11,13 @@ class MainPage(BasePage):
 
     def get_title(self):
         return self.driver.title
-    
+
     def get_balance(self):
         balance_str = self.find_element(self.BALANCE_ELEMENT).text
         return float(re.sub(r"[^\d.]", "", balance_str))
-    
+
     def click_first_possible_odds_button(self):
         return self.find_element(self.FIRST_POSSIBLE_ODDS_BUTTON).click()
+
+    def click_odds_button(self, match_id: str, selection: str):
+        return self.find_element((By.ID, f"odds-{match_id}-{selection.lower()}")).click()

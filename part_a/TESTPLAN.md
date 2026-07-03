@@ -140,6 +140,7 @@ Fields: **ID and Title**, **Spec Ref**, **Priority**, **Risk Rationale**, **Step
 - **Risk Rationale:** A wrong payout preview misleads the user about expected returns before they commit real money — a trust and compliance issue.
 - **Steps:** 1. Select an outcome with known odds. 2. Enter a stake. 3. Read the "Potential Payout" value displayed in the bet slip. 4. Compute expected payout = stake × odds.
 - **Expected Result:** Displayed potential payout matches stake × odds, rounded per business rules.
+- **Automation Status:** Automated (`tests/webui/test_potential_payout.py`)
 
 #### TC-11: Stake at minimum boundary
 - **Spec Ref:** 3 / 4.1
